@@ -1,0 +1,8 @@
+RULES.txt
+cli/
+examples/
+harness/
+kit.json
+competition.yaml
+program/
+.makefun/
